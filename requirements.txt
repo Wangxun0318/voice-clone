@@ -1,0 +1,8 @@
+mlx-audio
+mlx-lm
+gradio
+soundfile
+numpy
+scipy
+httpx
+huggingface_hub
